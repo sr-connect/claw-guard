@@ -1,0 +1,109 @@
+# ===================
+# Dependencies
+# ===================
+node_modules/
+package-lock.json
+
+# ===================
+# Build Output
+# ===================
+dist/
+build/
+out/
+
+# ===================
+# IDE & Editors
+# ===================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# ===================
+# OS Files
+# ===================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ===================
+# Logs
+# ===================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# ===================
+# Test & Coverage
+# ===================
+coverage/
+.nyc_output/
+*.lcov
+.coverage
+
+# ===================
+# Environment & Secrets
+# ===================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===================
+# Claw Guard User Config
+# ===================
+.claw_guard/
+
+# ===================
+# Package Managers
+# ===================
+.npm/
+.yarn/
+.pnpm-store/
+.pnpm-debug.log
+
+# ===================
+# TypeScript
+# ===================
+*.tsbuildinfo
+.tsc-output/
+
+# ===================
+# Temporary Files
+# ===================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ===================
+# Debug
+# ===================
+.debug/
+debug.log
+
+# ===================
+# Misc
+# ===================
+*.pid
+*.seed
+*.gz
+*.tgz
