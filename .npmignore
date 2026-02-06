@@ -1,0 +1,15 @@
+# Source files (dist is published)
+src/
+tests/
+
+# Config files
+tsconfig.json
+vitest.config.ts
+.github/
+
+# Development
+.gitignore
+.DS_Store
+
+# Docs (link to GitHub instead)
+docs/
